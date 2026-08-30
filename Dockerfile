@@ -1,4 +1,4 @@
-FROM docker.n8n.io/n8nio/n8n:latest
+FROM n8nio/n8n:latest
 
 # Render dynamically assigns a port via the PORT environment variable.
 # We map it to N8N_PORT so n8n binds correctly.
